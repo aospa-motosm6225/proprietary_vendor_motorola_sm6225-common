@@ -104,15 +104,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm6225-common/proprietary/vendor/radio/qcril_database/upgrade/9_version_update_ecc_table.sql:$(TARGET_COPY_OUT_VENDOR)/radio/qcril_database/upgrade/9_version_update_ecc_table.sql
 
 PRODUCT_PACKAGES += \
-    eglSubDriverAndroid \
-    libEGL_adreno \
-    libGLESv1_CM_adreno \
-    libGLESv2_adreno \
-    libq3dtools_adreno \
-    libq3dtools_esx \
-    vulkan.adreno \
-    libC2D2 \
-    libCB \
     libOmxAacDec \
     libOmxAlacDec \
     libOmxAmrDec \
@@ -122,20 +113,12 @@ PRODUCT_PACKAGES += \
     libOmxG711Dec \
     libOmxQcelp13Dec \
     libOmxWmaDec \
-    libOpenCL \
-    libVkLayer_q3dtools \
-    libadreno_utils \
-    libc2d30_bltlib \
     libcdsprpc \
     libdiag \
     libdsutils \
     libfastcvdsp_stub \
     libfastcvopt \
-    libgpudataproducer \
-    libgsl \
     libidl \
-    libllvm-glnext \
-    libllvm-qcom \
     libmdmdetect \
     libmm-hdcpmgr \
     libmmosal_vendor \
@@ -497,9 +480,3 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     vendor_bin_expat \
-    vendor_lib_libEGL_adreno_so \
-    vendor_lib_libGLESv2_adreno_so \
-    vendor_lib_libq3dtools_adreno \
-    vendor_lib64_libEGL_adreno_so \
-    vendor_lib64_libGLESv2_adreno_so \
-    vendor_lib64_libq3dtools_adreno_so
